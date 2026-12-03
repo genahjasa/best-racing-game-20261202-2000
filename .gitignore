@@ -1,0 +1,4 @@
+# Build output from main.ts (MAKEFUN_OUTPUT_DIR) — never committed.
+out/
+node_modules/
+.DS_Store
